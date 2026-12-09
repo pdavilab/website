@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Books - Patricio Davila</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="essays.html">Essays</a>
+    <a href="books.html" class="current">Books</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="page-header">
+    <h1 id="top">Books</h1>
+    <button onclick="toggleBookNav()" class="nav-toggle-btn">📚 Quick Navigation</button>
+  </div>
+  
+  <p class="intro-paragraph">
+    Books that have shaped my thinking, changed my perspective, or simply provided great insights. 
+    Each recommendation comes with my thoughts on why it's worth your time.
+  </p>
+
+  <div class="page-info">Page 1 of 2</div>
+  
+  <div class="book-nav-sidebar" id="bookNavSidebar">
+    <div class="book-nav-header">
+      <h3>All Books</h3>
+      <button onclick="toggleBookNav()" class="nav-close-btn">×</button>
+    </div>
+    <div class="book-nav-list">
+      <div class="nav-book-item current-page">
+        <a href="#the-design-of-everyday-things" onclick="toggleBookNav()">The Design of Everyday Things</a>
+        <span class="nav-author">by Don Norman</span>
+      </div><div class="nav-book-item current-page">
+        <a href="#thinking-fast-and-slow" onclick="toggleBookNav()">Thinking, Fast and Slow</a>
+        <span class="nav-author">by Daniel Kahneman</span>
+      </div><div class="nav-book-item current-page">
+        <a href="#deep-work" onclick="toggleBookNav()">Deep Work</a>
+        <span class="nav-author">by Cal Newport</span>
+      </div><div class="nav-book-item ">
+        <a href="books-2.html#the-mythical-man-month" onclick="toggleBookNav()">The Mythical Man-Month</a>
+        <span class="nav-author">by Frederick P. Brooks Jr.</span>
+      </div><div class="nav-book-item ">
+        <a href="books-2.html#zero-to-one" onclick="toggleBookNav()">Zero to One</a>
+        <span class="nav-author">by Peter Thiel</span>
+      </div><div class="nav-book-item ">
+        <a href="books-2.html#sapiens" onclick="toggleBookNav()">Sapiens</a>
+        <span class="nav-author">by Yuval Noah Harari</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="book-nav-overlay" id="bookNavOverlay" onclick="toggleBookNav()"></div>
+
+  <!-- Book Recommendations -->
+  <div class="book-list">
+    
+    <div class="book-item" id="the-design-of-everyday-things">
+      <div class="book-header">
+        <div>
+          <h2>The Design of Everyday Things</h2>
+          <p class="book-meta">by Don Norman</p>
+        </div>
+        <a href="#top" class="back-to-top">↑ Back to top</a>
+      </div>
+      <div class="book-thoughts">
+        <p>This book fundamentally changed how I think about design and user experience. Norman&#39;s principles of good design—visibility, feedback, constraints, mapping, consistency, and affordance—apply far beyond physical objects. I find myself using these concepts when designing software interfaces, organizing workflows, and even structuring arguments.</p>
+<h2>Key Design Principles</h2>
+<p>Norman&#39;s framework provides a mental model for evaluating any designed system:</p>
+<ul>
+<li><strong>Visibility</strong>: Make important functions obvious</li>
+<li><strong>Feedback</strong>: Provide clear responses to user actions  </li>
+<li><strong>Constraints</strong>: Guide users toward correct actions</li>
+<li><strong>Mapping</strong>: Create logical relationships between controls and effects</li>
+<li><strong>Consistency</strong>: Follow established patterns and conventions</li>
+<li><strong>Affordance</strong>: Make functions discoverable through design</li>
+</ul>
+<h2>The Blame Game</h2>
+<p>What I love most is Norman&#39;s emphasis on blaming the design, not the user, when things go wrong. This mindset shift has made me a better builder and a more empathetic problem solver. When users struggle with something I&#39;ve built, my first question is now &quot;What did I design poorly?&quot; rather than &quot;Why don&#39;t they understand?&quot;</p>
+<h2>Who Should Read This</h2>
+<p>Every developer and designer should read this. But it&#39;s also valuable for anyone who creates processes, writes documentation, or organizes information. The principles apply to any situation where humans interact with designed systems.</p>
+<h2>Final Thoughts</h2>
+<p>This book doesn&#39;t just teach design principles—it teaches a way of thinking about human-centered problem solving. I&#39;ve applied Norman&#39;s ideas to everything from API design to meeting agendas. It&#39;s one of those rare books that changes how you see the world around you.</p>
+
+      </div>
+    </div>
+
+    <div class="book-item" id="thinking-fast-and-slow">
+      <div class="book-header">
+        <div>
+          <h2>Thinking, Fast and Slow</h2>
+          <p class="book-meta">by Daniel Kahneman</p>
+        </div>
+        <a href="#top" class="back-to-top">↑ Back to top</a>
+      </div>
+      <div class="book-thoughts">
+        <p>Kahneman&#39;s exploration of System 1 (fast, intuitive) and System 2 (slow, deliberate) thinking has influenced how I approach decision-making in both personal and professional contexts. The book is dense with research but incredibly rewarding.</p>
+<h2>The Two Systems</h2>
+<p>Understanding how our minds work helps us make better decisions:</p>
+<ul>
+<li><strong>System 1</strong>: Fast, automatic, intuitive thinking. Great for routine decisions but prone to biases.</li>
+<li><strong>System 2</strong>: Slow, effortful, logical thinking. Better for complex problems but mentally taxing.</li>
+</ul>
+<p>The key insight is knowing when to engage System 2 for important decisions rather than defaulting to System 1&#39;s quick judgments.</p>
+<h2>Cognitive Biases in Practice</h2>
+<p>Understanding cognitive biases has made me more aware of my own blind spots and more skeptical of quick conclusions. Some that I encounter regularly:</p>
+<ul>
+<li><strong>Anchoring</strong>: Being overly influenced by first impressions or initial information</li>
+<li><strong>Loss aversion</strong>: Overweighting potential losses compared to equivalent gains  </li>
+<li><strong>Availability heuristic</strong>: Judging probability by how easily examples come to mind</li>
+<li><strong>Confirmation bias</strong>: Seeking information that confirms existing beliefs</li>
+</ul>
+<h2>Applications in Product Development</h2>
+<p>It&#39;s especially valuable for anyone involved in product decisions, where understanding user psychology is crucial. The insights on loss aversion and anchoring alone are worth the read for anyone designing user experiences or pricing strategies.</p>
+<h2>Final Thoughts</h2>
+<p>This book fundamentally changed how I think about thinking. While it&#39;s a challenging read, it provides a mental framework for better decision-making that applies to everything from daily choices to strategic business decisions.</p>
+
+      </div>
+    </div>
+
+    <div class="book-item" id="deep-work">
+      <div class="book-header">
+        <div>
+          <h2>Deep Work</h2>
+          <p class="book-meta">by Cal Newport</p>
+        </div>
+        <a href="#top" class="back-to-top">↑ Back to top</a>
+      </div>
+      <div class="book-thoughts">
+        <p>Newport&#39;s argument for the value of focused, uninterrupted work resonates deeply in our attention-fragmented world. The book provides both compelling evidence for why deep work matters and practical strategies for cultivating it.</p>
+<h2>The Deep Work Hypothesis</h2>
+<p>Newport defines deep work as &quot;professional activities performed in a state of distraction-free concentration that push your cognitive capabilities to their limit.&quot; He argues this skill is:</p>
+<ul>
+<li><strong>Increasingly rare</strong> in our hyperconnected economy</li>
+<li><strong>Increasingly valuable</strong> as automation handles routine tasks</li>
+<li><strong>Meaningful</strong> and satisfying on a personal level</li>
+</ul>
+<h2>Practical Strategies</h2>
+<p>I&#39;ve applied many of Newport&#39;s techniques with significant impact:</p>
+<ul>
+<li><strong>Time blocking</strong>: Scheduling specific blocks for deep work vs. shallow tasks</li>
+<li><strong>Ritual development</strong>: Creating consistent environments and routines for focused work</li>
+<li><strong>Digital minimalism</strong>: Being intentional about which tools and platforms deserve attention</li>
+<li><strong>Attention residue</strong>: Understanding how task-switching degrades cognitive performance</li>
+</ul>
+<h2>The Philosophy vs. Practice</h2>
+<p>What makes this book valuable is that it doesn&#39;t just advocate for deep work—it shows you how to build systems that make it possible. Newport provides specific frameworks for different work styles and career phases.</p>
+<h2>Who Should Read This</h2>
+<p>Essential for anyone whose work requires sustained focus: programmers, writers, researchers, strategists. But also valuable for anyone feeling overwhelmed by digital distractions and seeking more meaningful engagement with their work.</p>
+<h2>Final Thoughts</h2>
+<p>This book doesn&#39;t just talk about productivity—it talks about building a life around work that matters. Newport makes a compelling case that the ability to focus is becoming a superpower in the modern economy.</p>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Pagination -->
+  <div class="pagination"><span class="page-numbers"><a href="books.html" class="page-number active">1</a><a href="books-2.html" class="page-number">2</a></span><a href="books-2.html" class="pagination-btn">Next →</a></div>
+
+  <!-- JavaScript for navigation -->
+  <script>
+    function toggleBookNav() {
+      const sidebar = document.getElementById('bookNavSidebar');
+      const overlay = document.getElementById('bookNavOverlay');
+      const isOpen = sidebar.classList.contains('open');
+      
+      if (isOpen) {
+        sidebar.classList.remove('open');
+        overlay.classList.remove('open');
+        document.body.style.overflow = '';
+      } else {
+        sidebar.classList.add('open');
+        overlay.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+  </script>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Patricio Davila · chanel.uptight970@passinbox.com · <a href="https://tukanmx.com" target="_blank">Tukan</a> · <a href="/rss.xml">RSS</a></p>
+  </footer>
+</body>
+</html>

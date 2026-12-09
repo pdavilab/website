@@ -1,0 +1,23 @@
+{
+  "name": "patricio-website",
+  "version": "1.0.0",
+  "description": "Personal website with Markdown to HTML build system",
+  "main": "build.js",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js --watch",
+    "serve": "npx http-server . -p 3000"
+  },
+  "dependencies": {
+    "marked": "^9.1.2",
+    "fs-extra": "^11.1.1",
+    "chokidar": "^3.5.3",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "keywords": ["blog", "markdown", "personal-website"],
+  "author": "Patricio Davila",
+  "license": "MIT"
+}
