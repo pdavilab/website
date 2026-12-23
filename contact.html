@@ -4,193 +4,54 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact - Patricio Davila</title>
-  <style>
-    /* Base styles */
-    body {
-      font-family: Georgia, serif;
-      line-height: 1.6;
-      max-width: 650px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-      color: #111;
-      background-color: #fff;
-    }
-
-    /* Headings */
-    h1, h2, h3 {
-      font-family: Arial, sans-serif;
-      color: #1e3a8a; /* deep blue */
-      margin-top: 2rem;
-    }
-
-    h1 {
-      font-size: 2.2rem;
-      margin-bottom: 0.5rem;
-    }
-
-    h2 {
-      font-size: 1.5rem;
-      margin-top: 2.5rem;
-      margin-bottom: 1rem;
-    }
-
-    /* Navigation */
-    nav {
-      margin-bottom: 3rem;
-      text-align: center;
-      border-bottom: 1px solid #e5e7eb;
-      padding-bottom: 1rem;
-    }
-    nav a {
-      margin: 0 1.5rem;
-      text-decoration: none;
-      color: #1e3a8a;
-      font-weight: bold;
-      transition: color 0.2s ease;
-    }
-    nav a:hover {
-      color: #3b82f6; /* lighter blue on hover */
-    }
-
-    /* Current page indicator */
-    nav a.current {
-      color: #3b82f6;
-      border-bottom: 2px solid #3b82f6;
-    }
-
-    /* Links in content */
-    a {
-      color: #1e3a8a;
-      transition: color 0.2s ease;
-    }
-    a:hover {
-      color: #3b82f6;
-    }
-
-    /* Content styles */
-    p {
-      margin-bottom: 1.2rem;
-      font-size: 1.05rem;
-    }
-
-    .intro-paragraph {
-      font-size: 1.15rem;
-      margin-bottom: 2rem;
-    }
-
-    /* Contact methods */
-    .contact-method {
-      margin-bottom: 1.5rem;
-      padding: 1rem;
-      background-color: #f8fafc;
-      border-left: 3px solid #3b82f6;
-    }
-
-    .contact-method h3 {
-      margin-top: 0;
-      margin-bottom: 0.5rem;
-      color: #1e3a8a;
-    }
-
-    /* Footer */
-    footer {
-      margin-top: 4rem;
-      font-size: 0.9rem;
-      text-align: center;
-      color: #555;
-      border-top: 1px solid #e5e7eb;
-      padding-top: 2rem;
-    }
-
-    /* Responsive design */
-    @media (max-width: 768px) {
-      body {
-        margin: 1rem auto;
-        font-size: 1rem;
-      }
-      
-      nav a {
-        margin: 0 1rem;
-        font-size: 0.95rem;
-      }
-      
-      h1 {
-        font-size: 1.8rem;
-      }
-
-      .intro-paragraph {
-        font-size: 1.1rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="alternate" type="application/rss+xml" title="Patricio Davila - Essays" href="rss.xml">
+  <script src="theme.js"></script>
 </head>
 <body>
-  <!-- Navigation -->
-  <nav>
+<div class="page">
+  <a class="name" href="index.html">Patricio Davila</a>
+  <nav aria-label="Main">
     <a href="index.html">Home</a>
     <a href="essays.html">Essays</a>
     <a href="books.html">Books</a>
     <a href="about.html">About</a>
-    <a href="contact.html" class="current">Contact</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+    <a href="rss.xml">RSS</a>
   </nav>
 
-  <!-- Main Content -->
-  <h1>Contact</h1>
-  
-  <p class="intro-paragraph">
-    I'm always interested in hearing from readers, collaborators, and fellow builders. 
-    Feel free to reach out if you'd like to discuss ideas, projects, or just say hello.
-  </p>
+  <main>
+    <h1>Contact</h1>
+    <div class="prose">
+<p>I&#39;m always interested in hearing from readers, collaborators, and fellow builders. Feel free to reach out if you&#39;d like to discuss ideas, projects, or just say hello.</p>
+<h2>Get In Touch</h2>
+<h3>Email</h3>
+<p>The best way to reach me is by email: <strong>chanel.uptight970@passinbox.com</strong></p>
+<p>I try to respond to all thoughtful emails within a few days. If you&#39;re reaching out about a specific essay or topic, feel free to reference it in your message.</p>
+<h3>Social</h3>
+<p>You can also find me on <a href="https://github.com/pdavilab">GitHub</a>.</p>
+<h3>Response Time</h3>
+<p>I aim to respond to emails within 2-3 days. If your message is time-sensitive, please mention that in the subject line.</p>
+<h2>What I&#39;m Looking For</h2>
+<p>I&#39;m particularly interested in hearing about:</p>
+<ul>
+<li>Thoughtful responses to my essays</li>
+<li>Interesting projects you&#39;re working on</li>
+<li>Collaboration opportunities</li>
+<li>Book or article recommendations</li>
+<li>Speaking opportunities</li>
+<li>Technical discussions and debates</li>
+</ul>
+<p>Please note: I receive a lot of email, so I may not be able to respond to every message. I do read everything that comes through, and I appreciate you taking the time to reach out.</p>
 
-  <h2>Get In Touch</h2>
+    </div>
+  </main>
 
-  <div class="contact-method">
-    <h3>Email</h3>
-    <p>
-      The best way to reach me is by email: <strong>chanel.uptight970@passinbox.com</strong>
-    </p>
-    <p>
-      I try to respond to all thoughtful emails within a few days. If you're reaching out 
-      about a specific essay or topic, feel free to reference it in your message.
-    </p>
-  </div>
-
-  <div class="contact-method">
-    <h3>Social</h3>
-    <p>
-      You can also find me on <a href="https://github.com/pdavilab" target="_blank" rel="noopener">GitHub</a>.
-    </p>
-  </div>
-
-  <div class="contact-method">
-    <h3>Response Time</h3>
-    <p>
-      I aim to respond to emails within 2-3 days. If your message is time-sensitive, 
-      please mention that in the subject line.
-    </p>
-  </div>
-
-  <h2>What I'm Looking For</h2>
-  <p>
-    I'm particularly interested in hearing about:
-  </p>
-  <ul>
-    <li>Thoughtful responses to my essays</li>
-    <li>Interesting projects you're working on</li>
-    <li>Collaboration opportunities</li>
-    <li>Book or article recommendations</li>
-    <li>Speaking opportunities</li>
-    <li>Technical discussions and debates</li>
-  </ul>
-
-  <p>
-    Please note: I receive a lot of email, so I may not be able to respond to every message. 
-    I do read everything that comes through, and I appreciate you taking the time to reach out.
-  </p>
-
-  <!-- Footer -->
   <footer>
-    <p>© 2026 Patricio Davila · chanel.uptight970@passinbox.com · <a href="https://tukanmx.com" target="_blank">Tukan</a> · <a href="/rss.xml">RSS</a></p>
+    <span>© 2026 Patricio Davila</span>
+    <button id="theme" type="button" hidden>Dark background</button>
   </footer>
+</div>
 </body>
 </html>
