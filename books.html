@@ -5,74 +5,40 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Books - Patricio Davila</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="alternate" type="application/rss+xml" title="Patricio Davila - Essays" href="rss.xml">
+  <script src="theme.js"></script>
 </head>
 <body>
-  <!-- Navigation -->
-  <nav>
+<div class="page">
+  <a class="name" href="index.html">Patricio Davila</a>
+  <nav aria-label="Main">
     <a href="index.html">Home</a>
     <a href="essays.html">Essays</a>
-    <a href="books.html" class="current">Books</a>
+    <a href="books.html" aria-current="page">Books</a>
     <a href="about.html">About</a>
     <a href="contact.html">Contact</a>
+    <a href="rss.xml">RSS</a>
   </nav>
 
-  <!-- Main Content -->
-  <div class="page-header">
-    <h1 id="top">Books</h1>
-    <button onclick="toggleBookNav()" class="nav-toggle-btn">📚 Quick Navigation</button>
-  </div>
-  
-  <p class="intro-paragraph">
-    Books that have shaped my thinking, changed my perspective, or simply provided great insights. 
-    Each recommendation comes with my thoughts on why it's worth your time.
-  </p>
+  <main>
+    <h1>Books</h1>
+    <p class="lead">Books that have shaped my thinking, changed my perspective, or simply provided great insights. Each recommendation comes with my thoughts on why it's worth your time.</p>
+    <ul class="links short">
+      <li><a href="#the-design-of-everyday-things">The Design of Everyday Things</a><p>Don Norman</p></li>
+      <li><a href="#thinking-fast-and-slow">Thinking, Fast and Slow</a><p>Daniel Kahneman</p></li>
+      <li><a href="#deep-work">Deep Work</a><p>Cal Newport</p></li>
+      <li><a href="#the-mythical-man-month">The Mythical Man-Month</a><p>Frederick P. Brooks Jr.</p></li>
+      <li><a href="#zero-to-one">Zero to One</a><p>Peter Thiel</p></li>
+      <li><a href="#sapiens">Sapiens</a><p>Yuval Noah Harari</p></li>
+    </ul>
 
-  <div class="page-info">Page 1 of 2</div>
-  
-  <div class="book-nav-sidebar" id="bookNavSidebar">
-    <div class="book-nav-header">
-      <h3>All Books</h3>
-      <button onclick="toggleBookNav()" class="nav-close-btn">×</button>
-    </div>
-    <div class="book-nav-list">
-      <div class="nav-book-item current-page">
-        <a href="#the-design-of-everyday-things" onclick="toggleBookNav()">The Design of Everyday Things</a>
-        <span class="nav-author">by Don Norman</span>
-      </div><div class="nav-book-item current-page">
-        <a href="#thinking-fast-and-slow" onclick="toggleBookNav()">Thinking, Fast and Slow</a>
-        <span class="nav-author">by Daniel Kahneman</span>
-      </div><div class="nav-book-item current-page">
-        <a href="#deep-work" onclick="toggleBookNav()">Deep Work</a>
-        <span class="nav-author">by Cal Newport</span>
-      </div><div class="nav-book-item ">
-        <a href="books-2.html#the-mythical-man-month" onclick="toggleBookNav()">The Mythical Man-Month</a>
-        <span class="nav-author">by Frederick P. Brooks Jr.</span>
-      </div><div class="nav-book-item ">
-        <a href="books-2.html#zero-to-one" onclick="toggleBookNav()">Zero to One</a>
-        <span class="nav-author">by Peter Thiel</span>
-      </div><div class="nav-book-item ">
-        <a href="books-2.html#sapiens" onclick="toggleBookNav()">Sapiens</a>
-        <span class="nav-author">by Yuval Noah Harari</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="book-nav-overlay" id="bookNavOverlay" onclick="toggleBookNav()"></div>
-
-  <!-- Book Recommendations -->
-  <div class="book-list">
-    
-    <div class="book-item" id="the-design-of-everyday-things">
-      <div class="book-header">
-        <div>
-          <h2>The Design of Everyday Things</h2>
-          <p class="book-meta">by Don Norman</p>
-        </div>
-        <a href="#top" class="back-to-top">↑ Back to top</a>
-      </div>
-      <div class="book-thoughts">
-        <p>This book fundamentally changed how I think about design and user experience. Norman&#39;s principles of good design—visibility, feedback, constraints, mapping, consistency, and affordance—apply far beyond physical objects. I find myself using these concepts when designing software interfaces, organizing workflows, and even structuring arguments.</p>
-<h2>Key Design Principles</h2>
+    <section class="book" id="the-design-of-everyday-things">
+      <h2>The Design of Everyday Things</h2>
+      <p class="date">Don Norman</p>
+      <div class="prose">
+<p>This book fundamentally changed how I think about design and user experience. Norman&#39;s principles of good design—visibility, feedback, constraints, mapping, consistency, and affordance—apply far beyond physical objects. I find myself using these concepts when designing software interfaces, organizing workflows, and even structuring arguments.</p>
+<h3>Key Design Principles</h3>
 <p>Norman&#39;s framework provides a mental model for evaluating any designed system:</p>
 <ul>
 <li><strong>Visibility</strong>: Make important functions obvious</li>
@@ -82,34 +48,29 @@
 <li><strong>Consistency</strong>: Follow established patterns and conventions</li>
 <li><strong>Affordance</strong>: Make functions discoverable through design</li>
 </ul>
-<h2>The Blame Game</h2>
+<h3>The Blame Game</h3>
 <p>What I love most is Norman&#39;s emphasis on blaming the design, not the user, when things go wrong. This mindset shift has made me a better builder and a more empathetic problem solver. When users struggle with something I&#39;ve built, my first question is now &quot;What did I design poorly?&quot; rather than &quot;Why don&#39;t they understand?&quot;</p>
-<h2>Who Should Read This</h2>
+<h3>Who Should Read This</h3>
 <p>Every developer and designer should read this. But it&#39;s also valuable for anyone who creates processes, writes documentation, or organizes information. The principles apply to any situation where humans interact with designed systems.</p>
-<h2>Final Thoughts</h2>
+<h3>Final Thoughts</h3>
 <p>This book doesn&#39;t just teach design principles—it teaches a way of thinking about human-centered problem solving. I&#39;ve applied Norman&#39;s ideas to everything from API design to meeting agendas. It&#39;s one of those rare books that changes how you see the world around you.</p>
 
       </div>
-    </div>
+    </section>
 
-    <div class="book-item" id="thinking-fast-and-slow">
-      <div class="book-header">
-        <div>
-          <h2>Thinking, Fast and Slow</h2>
-          <p class="book-meta">by Daniel Kahneman</p>
-        </div>
-        <a href="#top" class="back-to-top">↑ Back to top</a>
-      </div>
-      <div class="book-thoughts">
-        <p>Kahneman&#39;s exploration of System 1 (fast, intuitive) and System 2 (slow, deliberate) thinking has influenced how I approach decision-making in both personal and professional contexts. The book is dense with research but incredibly rewarding.</p>
-<h2>The Two Systems</h2>
+    <section class="book" id="thinking-fast-and-slow">
+      <h2>Thinking, Fast and Slow</h2>
+      <p class="date">Daniel Kahneman</p>
+      <div class="prose">
+<p>Kahneman&#39;s exploration of System 1 (fast, intuitive) and System 2 (slow, deliberate) thinking has influenced how I approach decision-making in both personal and professional contexts. The book is dense with research but incredibly rewarding.</p>
+<h3>The Two Systems</h3>
 <p>Understanding how our minds work helps us make better decisions:</p>
 <ul>
 <li><strong>System 1</strong>: Fast, automatic, intuitive thinking. Great for routine decisions but prone to biases.</li>
 <li><strong>System 2</strong>: Slow, effortful, logical thinking. Better for complex problems but mentally taxing.</li>
 </ul>
 <p>The key insight is knowing when to engage System 2 for important decisions rather than defaulting to System 1&#39;s quick judgments.</p>
-<h2>Cognitive Biases in Practice</h2>
+<h3>Cognitive Biases in Practice</h3>
 <p>Understanding cognitive biases has made me more aware of my own blind spots and more skeptical of quick conclusions. Some that I encounter regularly:</p>
 <ul>
 <li><strong>Anchoring</strong>: Being overly influenced by first impressions or initial information</li>
@@ -117,32 +78,27 @@
 <li><strong>Availability heuristic</strong>: Judging probability by how easily examples come to mind</li>
 <li><strong>Confirmation bias</strong>: Seeking information that confirms existing beliefs</li>
 </ul>
-<h2>Applications in Product Development</h2>
+<h3>Applications in Product Development</h3>
 <p>It&#39;s especially valuable for anyone involved in product decisions, where understanding user psychology is crucial. The insights on loss aversion and anchoring alone are worth the read for anyone designing user experiences or pricing strategies.</p>
-<h2>Final Thoughts</h2>
+<h3>Final Thoughts</h3>
 <p>This book fundamentally changed how I think about thinking. While it&#39;s a challenging read, it provides a mental framework for better decision-making that applies to everything from daily choices to strategic business decisions.</p>
 
       </div>
-    </div>
+    </section>
 
-    <div class="book-item" id="deep-work">
-      <div class="book-header">
-        <div>
-          <h2>Deep Work</h2>
-          <p class="book-meta">by Cal Newport</p>
-        </div>
-        <a href="#top" class="back-to-top">↑ Back to top</a>
-      </div>
-      <div class="book-thoughts">
-        <p>Newport&#39;s argument for the value of focused, uninterrupted work resonates deeply in our attention-fragmented world. The book provides both compelling evidence for why deep work matters and practical strategies for cultivating it.</p>
-<h2>The Deep Work Hypothesis</h2>
+    <section class="book" id="deep-work">
+      <h2>Deep Work</h2>
+      <p class="date">Cal Newport</p>
+      <div class="prose">
+<p>Newport&#39;s argument for the value of focused, uninterrupted work resonates deeply in our attention-fragmented world. The book provides both compelling evidence for why deep work matters and practical strategies for cultivating it.</p>
+<h3>The Deep Work Hypothesis</h3>
 <p>Newport defines deep work as &quot;professional activities performed in a state of distraction-free concentration that push your cognitive capabilities to their limit.&quot; He argues this skill is:</p>
 <ul>
 <li><strong>Increasingly rare</strong> in our hyperconnected economy</li>
 <li><strong>Increasingly valuable</strong> as automation handles routine tasks</li>
 <li><strong>Meaningful</strong> and satisfying on a personal level</li>
 </ul>
-<h2>Practical Strategies</h2>
+<h3>Practical Strategies</h3>
 <p>I&#39;ve applied many of Newport&#39;s techniques with significant impact:</p>
 <ul>
 <li><strong>Time blocking</strong>: Scheduling specific blocks for deep work vs. shallow tasks</li>
@@ -150,42 +106,111 @@
 <li><strong>Digital minimalism</strong>: Being intentional about which tools and platforms deserve attention</li>
 <li><strong>Attention residue</strong>: Understanding how task-switching degrades cognitive performance</li>
 </ul>
-<h2>The Philosophy vs. Practice</h2>
+<h3>The Philosophy vs. Practice</h3>
 <p>What makes this book valuable is that it doesn&#39;t just advocate for deep work—it shows you how to build systems that make it possible. Newport provides specific frameworks for different work styles and career phases.</p>
-<h2>Who Should Read This</h2>
+<h3>Who Should Read This</h3>
 <p>Essential for anyone whose work requires sustained focus: programmers, writers, researchers, strategists. But also valuable for anyone feeling overwhelmed by digital distractions and seeking more meaningful engagement with their work.</p>
-<h2>Final Thoughts</h2>
+<h3>Final Thoughts</h3>
 <p>This book doesn&#39;t just talk about productivity—it talks about building a life around work that matters. Newport makes a compelling case that the ability to focus is becoming a superpower in the modern economy.</p>
 
       </div>
-    </div>
-  </div>
+    </section>
 
-  <!-- Pagination -->
-  <div class="pagination"><span class="page-numbers"><a href="books.html" class="page-number active">1</a><a href="books-2.html" class="page-number">2</a></span><a href="books-2.html" class="pagination-btn">Next →</a></div>
+    <section class="book" id="the-mythical-man-month">
+      <h2>The Mythical Man-Month</h2>
+      <p class="date">Frederick P. Brooks Jr.</p>
+      <div class="prose">
+<p>Despite being written decades ago, Brooks&#39; insights about software development remain painfully relevant. The core thesis—that adding people to a late project makes it later—is something I&#39;ve witnessed repeatedly. But the book goes much deeper than that famous law.</p>
+<h3>The Communications Problem</h3>
+<p>Brooks identified that the real challenge in software projects is communication between team members. As team size grows, communication overhead grows exponentially:</p>
+<ul>
+<li>2 people = 1 communication path</li>
+<li>5 people = 10 communication paths  </li>
+<li>10 people = 45 communication paths</li>
+</ul>
+<p>This mathematical reality means that simply adding developers often creates more problems than it solves.</p>
+<h3>Conceptual Integrity</h3>
+<p>One of Brooks&#39; most important insights is about <strong>conceptual integrity</strong>—the idea that a system&#39;s design should reflect a single, coherent vision. This is more important than having the best individual components.</p>
+<p>Brooks advocates for a small, talented architectural team rather than a large committee. This resonates with modern practices around tech leads and architectural decision records.</p>
+<h3>Essential vs. Accidental Complexity</h3>
+<p>Brooks distinguishes between:</p>
+<ul>
+<li><strong>Essential complexity</strong>: The inherent difficulty of the problem you&#39;re solving</li>
+<li><strong>Accidental complexity</strong>: Complications introduced by your tools, processes, or architecture</li>
+</ul>
+<p>Much of software engineering involves minimizing accidental complexity while acknowledging that essential complexity can&#39;t be eliminated—only managed.</p>
+<h3>Timeless Lessons</h3>
+<p>The book&#39;s discussion of the surgical team model predates but aligns with modern ideas about small, cross-functional teams. The emphasis on prototyping and iterative development feels remarkably contemporary.</p>
+<h3>Final Thoughts</h3>
+<p>This book fundamentally shaped how I think about building software and organizing teams. It&#39;s a reminder that the fundamental challenges of software development are more about people and communication than technology. Essential reading for any engineering leader.</p>
 
-  <!-- JavaScript for navigation -->
-  <script>
-    function toggleBookNav() {
-      const sidebar = document.getElementById('bookNavSidebar');
-      const overlay = document.getElementById('bookNavOverlay');
-      const isOpen = sidebar.classList.contains('open');
-      
-      if (isOpen) {
-        sidebar.classList.remove('open');
-        overlay.classList.remove('open');
-        document.body.style.overflow = '';
-      } else {
-        sidebar.classList.add('open');
-        overlay.classList.add('open');
-        document.body.style.overflow = 'hidden';
-      }
-    }
-  </script>
+      </div>
+    </section>
 
-  <!-- Footer -->
+    <section class="book" id="zero-to-one">
+      <h2>Zero to One</h2>
+      <p class="date">Peter Thiel</p>
+      <div class="prose">
+<p>Thiel&#39;s contrarian thinking challenges conventional startup wisdom in refreshing ways. His argument that competition is for losers and that monopolies drive innovation runs counter to everything we&#39;re taught about markets, but his examples are compelling.</p>
+<h3>The Power of Monopolies</h3>
+<p>Thiel argues that successful businesses create monopolies by being so much better at something that no one else can compete. This isn&#39;t about crushing competitors—it&#39;s about creating new categories where you&#39;re the only player.</p>
+<p>Examples he gives include Google (search), PayPal (online payments), and Facebook (social networking). Each created something genuinely new rather than incrementally improving existing solutions.</p>
+<h3>Zero to One vs. One to N</h3>
+<p>The book&#39;s central metaphor distinguishes between:</p>
+<ul>
+<li><strong>One to N</strong>: Copying existing ideas and competing in established markets</li>
+<li><strong>Zero to One</strong>: Creating something genuinely new and valuable</li>
+</ul>
+<p>Thiel argues that real value comes from going from zero to one—inventing new solutions rather than optimizing existing ones.</p>
+<h3>The Importance of Secrets</h3>
+<p>One of Thiel&#39;s most intriguing ideas is about &quot;secrets&quot;—important truths that are known to few people. Successful startups often discover secrets about what people need or want that others have missed.</p>
+<p>This encourages asking contrarian questions: What important truth do very few people agree with you on?</p>
+<h3>Building for the Long Term</h3>
+<p>Thiel emphasizes building businesses that can grow and compound over decades, not just quarters. This long-term thinking influences decisions about technology choices, market positioning, and team building.</p>
+<h3>Final Thoughts</h3>
+<p>What stuck with me most is the emphasis on building something genuinely new rather than iterating on existing ideas. The book pushes you to think bigger and question assumptions about how business and innovation work. Essential reading for anyone building something new.</p>
+
+      </div>
+    </section>
+
+    <section class="book" id="sapiens">
+      <h2>Sapiens</h2>
+      <p class="date">Yuval Noah Harari</p>
+      <div class="prose">
+<p>Harari&#39;s sweeping narrative of human history is both humbling and fascinating. His exploration of how shared myths and stories enable large-scale cooperation gave me new appreciation for the power of narrative in organizations and society.</p>
+<h3>The Power of Shared Myths</h3>
+<p>Harari&#39;s most compelling insight is how humans learned to cooperate at scale through shared beliefs in &quot;imagined realities&quot;—money, corporations, nations, religions. These aren&#39;t &quot;real&quot; in a physical sense, but they&#39;re incredibly powerful because we all believe in them.</p>
+<p>This has changed how I think about:</p>
+<ul>
+<li><strong>Company culture</strong>: The stories we tell ourselves about why we work together</li>
+<li><strong>Product messaging</strong>: How we frame what we&#39;re building and why it matters</li>
+<li><strong>Team alignment</strong>: The shared narratives that keep groups focused</li>
+</ul>
+<h3>The Three Revolutions</h3>
+<p>Harari frames human history around three major revolutions:</p>
+<ol>
+<li><strong>Cognitive Revolution</strong> (70,000 years ago): Development of complex language and abstract thinking</li>
+<li><strong>Agricultural Revolution</strong> (10,000 years ago): Transition from hunting-gathering to farming</li>
+<li><strong>Scientific Revolution</strong> (500 years ago): Systematic understanding and manipulation of nature</li>
+</ol>
+<p>Each revolution fundamentally changed not just how humans live, but how we think about ourselves and our place in the world.</p>
+<h3>Historical Context for Modern Challenges</h3>
+<p>The book&#39;s discussion of the Agricultural and Scientific Revolutions provides valuable context for understanding our current technological moment. We&#39;re potentially experiencing a fourth revolution around AI, biotechnology, and global connectivity.</p>
+<p>Harari&#39;s historical perspective helps frame current debates about automation, inequality, and social coordination in a longer context.</p>
+<h3>The Double-Edged Sword of Progress</h3>
+<p>One of Harari&#39;s recurring themes is that human &quot;progress&quot; often comes with unexpected costs. The Agricultural Revolution led to larger populations but also harder work and social stratification. The Scientific Revolution brought incredible capabilities but also new forms of suffering.</p>
+<p>This nuanced view of progress has influenced how I think about technological development and unintended consequences.</p>
+<h3>Final Thoughts</h3>
+<p>While some of Harari&#39;s predictions feel speculative, his historical analysis is thought-provoking and accessible. It&#39;s the kind of book that changes how you see humanity&#39;s place in the world and provides useful mental models for thinking about cooperation, progress, and the future.</p>
+
+      </div>
+    </section>
+  </main>
+
   <footer>
-    <p>© 2026 Patricio Davila · chanel.uptight970@passinbox.com · <a href="https://tukanmx.com" target="_blank">Tukan</a> · <a href="/rss.xml">RSS</a></p>
+    <span>© 2026 Patricio Davila</span>
+    <button id="theme" type="button" hidden>Dark background</button>
   </footer>
+</div>
 </body>
 </html>

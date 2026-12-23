@@ -1,12 +1,12 @@
 # Personal Website
 
-A minimalist, text-first personal website inspired by Paul Graham's design philosophy, with modern blue-toned aesthetics and **Markdown-powered content management**.
+A minimalist, text-first personal website somewhere between Paul Graham's site and Cal Newport's, with **Markdown-powered content management**.
 
 ## Features
 
 - ✅ **Markdown-first workflow** - Write articles in `.md`, automatically converted to HTML
-- ✅ Clean, readable typography (Georgia serif for body, Arial sans-serif for headers)
-- ✅ Blue color scheme (#1e3a8a, #3b82f6) with subtle hover effects
+- ✅ Self-hosted type: Alegreya Sans, with Alegreya for long reading
+- ✅ White by default, with a dark switch at the bottom of each page
 - ✅ Responsive design optimized for mobile and desktop
 - ✅ Simple navigation between Home, Essays, About, and Contact
 - ✅ **Automated build system** with watch mode for development
@@ -62,8 +62,8 @@ npm run build
 This will:
 - Convert all `.md` files in `src/` to essay HTML pages
 - Convert all `.md` files in `src/books/` to generate the books page
-- Update homepage with latest essays and book recommendations
-- Update essays listing page
+- Build Home, About and Contact from `src/pages/`
+- Rebuild the essays list and the RSS feed
 
 ### 4. Development Mode (Auto-rebuild on changes)
 ```bash
@@ -82,6 +82,7 @@ npm run serve
 │   ├── _template.md       # Template for new articles
 │   ├── why-simplicity-wins.md
 │   ├── notes-on-building.md
+│   ├── pages/             # The words on Home, About and Contact
 │   └── books/             # 📚 Write your book reviews here
 │       ├── _book-template.md
 │       ├── the-design-of-everyday-things.md
@@ -89,11 +90,13 @@ npm run serve
 │       └── [more books...]
 ├── essays/                 # 🚀 Generated HTML files (auto-generated)
 ├── books.html             # 📚 Generated books page (auto-generated)
-├── index.html             # Homepage (auto-updated with latest content)
-├── essays.html            # Essays listing (auto-updated)
-├── about.html             # About page
-├── contact.html           # Contact page
+├── index.html             # Homepage (auto-generated)
+├── essays.html            # Essays listing (auto-generated)
+├── about.html             # About page (auto-generated)
+├── contact.html           # Contact page (auto-generated)
+├── assets/                # The duck and the fonts
 ├── styles.css             # Shared styles
+├── theme.js               # The dark switch
 ├── build.js               # Build system
 ├── package.json           # Dependencies
 └── README.md              # This file
@@ -178,8 +181,7 @@ Replace the following placeholders throughout the site:
 ### Content
 1. **Write articles in Markdown**: Create `.md` files in the `src/` directory
 2. **Use the template**: Copy `src/_template.md` as a starting point
-3. **Update About page**: Edit `about.html` with your background and interests
-4. **Update Contact**: Modify contact information in `contact.html`
+3. **Update Home, About or Contact**: Edit `src/pages/home.md`, `about.md` or `contact.md`
 
 ## Adding New Essays
 
@@ -189,11 +191,6 @@ Replace the following placeholders throughout the site:
 3. Write your content in Markdown
 4. Run `npm run build`
 5. Your essay automatically appears on the website!
-
-**Manual Way (Not recommended):**
-1. Create HTML file manually in `essays/` directory
-2. Update essays list in `index.html` and `essays.html`
-3. Add to `rss.xml`
 
 ## Development Workflow
 
@@ -220,15 +217,8 @@ npm run build
 
 ### Styling
 - All styles are in `styles.css` for easy maintenance
-- Color scheme uses CSS variables for the blue tones
-- Mobile-first responsive design with breakpoints at 768px and 480px
-
-## Adding New Essays
-
-1. Create a new HTML file in the `essays/` directory
-2. Use the existing essay templates as a starting point
-3. Update the essays list in both `index.html` and `essays.html`
-4. Add the new essay to `rss.xml`
+- Colors are CSS variables at the top of the file
+- One breakpoint for phones, at 44rem
 
 ## Deployment Options
 

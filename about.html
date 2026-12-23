@@ -4,185 +4,51 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About - Patricio Davila</title>
-  <style>
-    /* Base styles */
-    body {
-      font-family: Georgia, serif;
-      line-height: 1.6;
-      max-width: 650px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-      color: #111;
-      background-color: #fff;
-    }
-
-    /* Headings */
-    h1, h2, h3 {
-      font-family: Arial, sans-serif;
-      color: #1e3a8a; /* deep blue */
-      margin-top: 2rem;
-    }
-
-    h1 {
-      font-size: 2.2rem;
-      margin-bottom: 0.5rem;
-    }
-
-    h2 {
-      font-size: 1.5rem;
-      margin-top: 2.5rem;
-      margin-bottom: 1rem;
-    }
-
-    /* Navigation */
-    nav {
-      margin-bottom: 3rem;
-      text-align: center;
-      border-bottom: 1px solid #e5e7eb;
-      padding-bottom: 1rem;
-    }
-    nav a {
-      margin: 0 1.5rem;
-      text-decoration: none;
-      color: #1e3a8a;
-      font-weight: bold;
-      transition: color 0.2s ease;
-    }
-    nav a:hover {
-      color: #3b82f6; /* lighter blue on hover */
-    }
-
-    /* Current page indicator */
-    nav a.current {
-      color: #3b82f6;
-      border-bottom: 2px solid #3b82f6;
-    }
-
-    /* Links in content */
-    a {
-      color: #1e3a8a;
-      transition: color 0.2s ease;
-    }
-    a:hover {
-      color: #3b82f6;
-    }
-
-    /* Content styles */
-    p {
-      margin-bottom: 1.2rem;
-      font-size: 1.05rem;
-    }
-
-    .intro-paragraph {
-      font-size: 1.15rem;
-      margin-bottom: 2rem;
-    }
-
-    /* Lists */
-    ul {
-      margin-bottom: 1.5rem;
-    }
-
-    ul li {
-      margin-bottom: 0.5rem;
-    }
-
-    /* Footer */
-    footer {
-      margin-top: 4rem;
-      font-size: 0.9rem;
-      text-align: center;
-      color: #555;
-      border-top: 1px solid #e5e7eb;
-      padding-top: 2rem;
-    }
-
-    /* Responsive design */
-    @media (max-width: 768px) {
-      body {
-        margin: 1rem auto;
-        font-size: 1rem;
-      }
-      
-      nav a {
-        margin: 0 1rem;
-        font-size: 0.95rem;
-      }
-      
-      h1 {
-        font-size: 1.8rem;
-      }
-
-      .intro-paragraph {
-        font-size: 1.1rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="alternate" type="application/rss+xml" title="Patricio Davila - Essays" href="rss.xml">
+  <script src="theme.js"></script>
 </head>
 <body>
-  <!-- Navigation -->
-  <nav>
+<div class="page">
+  <a class="name" href="index.html">Patricio Davila</a>
+  <nav aria-label="Main">
     <a href="index.html">Home</a>
     <a href="essays.html">Essays</a>
     <a href="books.html">Books</a>
-    <a href="about.html" class="current">About</a>
+    <a href="about.html" aria-current="page">About</a>
     <a href="contact.html">Contact</a>
+    <a href="rss.xml">RSS</a>
   </nav>
 
-  <!-- Main Content -->
-  <h1>About</h1>
-  
-  <p class="intro-paragraph">
-    Hi, I'm Patricio Davila. I build things, write about ideas, and believe in the power of 
-    clear thinking and simple solutions.
-  </p>
+  <main>
+    <h1>About</h1>
+    <div class="prose">
+<p>Hi, I&#39;m Patricio Davila. I build things, write about ideas, and believe in the power of clear thinking and simple solutions.</p>
+<p>I&#39;m a software engineer with a passion for creating products that solve real problems. Over the years, I&#39;ve worked on everything from early-stage startups to established companies, always with a focus on building systems that are both powerful and maintainable.</p>
+<p>This website is my attempt to document thoughts, lessons learned, and ideas worth sharing. I write about technology, product development, and the principles that guide good work.</p>
+<h2>What I&#39;m Working On</h2>
+<p>Currently, I&#39;m focused on building innovative solutions at <a href="https://tukanmx.com">Tukan</a>, where I work on developing technology that makes a difference. I&#39;m particularly interested in developer tools, AI applications, and distributed systems that scale beautifully.</p>
+<h2>Influences</h2>
+<p>I&#39;m influenced by thinkers and writers like Paul Graham, John Carmack, and Rich Hickey. I believe in:</p>
+<ul>
+<li>Simple solutions over complex ones</li>
+<li>Clear writing as clear thinking</li>
+<li>Building for users, not just features</li>
+<li>Learning in public and sharing knowledge</li>
+<li>Systems thinking and long-term optimization</li>
+</ul>
+<h2>This Website</h2>
+<p>This site is intentionally minimal. It&#39;s built with plain HTML and CSS, focusing on readability and fast loading times. No frameworks, no tracking, no unnecessary complexity. Just ideas, clearly presented.</p>
+<p>If you&#39;d like to get in touch, feel free to <a href="contact.html">send me a message</a> or email me at <strong>chanel.uptight970@passinbox.com</strong>.</p>
 
-  <p>
-    I'm a software engineer with a passion for creating products that solve real problems. 
-    Over the years, I've worked on everything from early-stage startups to established 
-    companies, always with a focus on building systems that are both powerful and maintainable.
-  </p>
+    </div>
+  </main>
 
-  <p>
-    This website is my attempt to document thoughts, lessons learned, and ideas worth sharing. 
-    I write about technology, product development, and the principles that guide good work.
-  </p>
-
-  <h2>What I'm Working On</h2>
-  <p>
-    Currently, I'm focused on building innovative solutions at <a href="https://tukanmx.com" target="_blank">Tukan</a>, 
-    where I work on developing technology that makes a difference. I'm particularly interested in 
-    developer tools, AI applications, and distributed systems that scale beautifully.
-  </p>
-
-  <h2>Influences</h2>
-  <p>
-    I'm influenced by thinkers and writers like Paul Graham, John Carmack, and Rich Hickey. 
-    I believe in:
-  </p>
-  <ul>
-    <li>Simple solutions over complex ones</li>
-    <li>Clear writing as clear thinking</li>
-    <li>Building for users, not just features</li>
-    <li>Learning in public and sharing knowledge</li>
-    <li>Systems thinking and long-term optimization</li>
-  </ul>
-
-  <h2>This Website</h2>
-  <p>
-    This site is intentionally minimal. It's built with plain HTML and CSS, focusing on 
-    readability and fast loading times. No frameworks, no tracking, no unnecessary complexity. 
-    Just ideas, clearly presented.
-  </p>
-
-  <p>
-    If you'd like to get in touch, feel free to <a href="contact.html">send me a message</a> 
-    or email me at <strong>chanel.uptight970@passinbox.com</strong>.
-  </p>
-
-  <!-- Footer -->
   <footer>
-    <p>© 2026 Patricio Davila · chanel.uptight970@passinbox.com · <a href="https://tukanmx.com" target="_blank">Tukan</a> · <a href="/rss.xml">RSS</a></p>
+    <span>© 2026 Patricio Davila</span>
+    <button id="theme" type="button" hidden>Dark background</button>
   </footer>
+</div>
 </body>
 </html>

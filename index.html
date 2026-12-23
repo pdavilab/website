@@ -3,58 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Patricio Davila - Personal Website</title>
+  <title>Patricio Davila</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="alternate" type="application/rss+xml" title="Patricio Davila - Essays" href="rss.xml">
+  <script src="theme.js"></script>
 </head>
 <body>
-  <!-- Navigation -->
-  <nav>
-    <a href="index.html">Home</a>
+<div class="page">
+  <a class="name" href="index.html">Patricio Davila</a>
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
     <a href="essays.html">Essays</a>
     <a href="books.html">Books</a>
     <a href="about.html">About</a>
     <a href="contact.html">Contact</a>
+    <a href="rss.xml">RSS</a>
   </nav>
 
-  <!-- Main Content -->
-  <h1>Welcome</h1>
-  <div class="intro">
-    <p>
-      This is my personal corner of the internet. A place for thoughts, essays, and ideas 
-      presented without distraction. I believe in the power of clear writing and simple design.
-    </p>
-    <p>
-      Here you'll find my essays on technology, life, and building things that matter. 
-      The site is intentionally minimal—letting the ideas speak for themselves.
-    </p>
-  </div>
+  <main>
+    <div class="intro">
+      <div>
+        <h1>Engineer and founder</h1>
+        <p>I&#39;m one of the founders of <a href="https://tukanmx.com">Tukan</a>. I write here about building software, and about the books that change how I do it.</p>
+      </div>
+      <img src="assets/duck.webp" alt="Drawing of a mandarin duck" width="360" height="244">
+    </div>
+    <p class="new"><b>New:</b> <a href="essays/why-simplicity-wins.html">Why Simplicity Wins</a></p>
 
-  <!-- Latest Essays -->
-  <h2>Latest Essays</h2>
-  <ul>
-    <li><a href="essays/why-simplicity-wins.html">Why Simplicity Wins</a> <span style="color: #666;">— September 24, 2025</span></li>
-    <li><a href="essays/notes-on-building.html">Notes on Building</a> <span style="color: #666;">— August 15, 2025</span></li>
-  </ul>
+    <div class="two">
+    <section>
+      <h2>Essays</h2>
+      <ul class="links">
+      <li>
+        <a href="essays/why-simplicity-wins.html">Why Simplicity Wins</a>
+        <p>Complexity is the enemy of execution. In software, design, and life, the simple solution is often the best solution.</p>
+      </li>
+      <li>
+        <a href="essays/notes-on-building.html">Notes on Building</a>
+        <p>What I&#39;ve learned about building products, teams, and sustainable systems over the years.</p>
+      </li>
+      </ul>
+    </section>
+    <section>
+      <h2>Books</h2>
+      <ul class="links short">
+      <li><a href="books.html#the-design-of-everyday-things">The Design of Everyday Things</a><p>Don Norman</p></li>
+      <li><a href="books.html#thinking-fast-and-slow">Thinking, Fast and Slow</a><p>Daniel Kahneman</p></li>
+      <li><a href="books.html#deep-work">Deep Work</a><p>Cal Newport</p></li>
+      <li><a href="books.html#the-mythical-man-month">The Mythical Man-Month</a><p>Frederick P. Brooks Jr.</p></li>
+      <li><a href="books.html#zero-to-one">Zero to One</a><p>Peter Thiel</p></li>
+      <li><a href="books.html#sapiens">Sapiens</a><p>Yuval Noah Harari</p></li>
+      </ul>
+    </section>
+    </div>
+  </main>
 
-  <p style="margin-top: 2rem;">
-    <a href="essays.html">View all essays →</a>
-  </p>
-
-  <!-- Featured Books -->
-  <h2>Recent Book Recommendations</h2>
-  <ul>
-    <li><a href="books.html#the-design-of-everyday-things">The Design of Everyday Things</a> <span style="color: #666;">— Don Norman</span></li>
-    <li><a href="books.html#thinking-fast-and-slow">Thinking, Fast and Slow</a> <span style="color: #666;">— Daniel Kahneman</span></li>
-    <li><a href="books.html#deep-work">Deep Work</a> <span style="color: #666;">— Cal Newport</span></li>
-  </ul>
-
-  <p style="margin-top: 2rem;">
-    <a href="books.html">View all book recommendations →</a>
-  </p>
-
-  <!-- Footer -->
   <footer>
-    <p>© 2026 Patricio Davila · chanel.uptight970@passinbox.com · <a href="https://tukanmx.com" target="_blank">Tukan</a> · <a href="/rss.xml">RSS</a></p>
+    <span>© 2026 Patricio Davila</span>
+    <button id="theme" type="button" hidden>Dark background</button>
   </footer>
+</div>
 </body>
 </html>

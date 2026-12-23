@@ -2,23 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Patricio Davila - Essays</title>
-    <link>https://pdavilab.github.io/</link>
+    <link>https://pdavilab.com/</link>
     <description>Essays on technology, life, and building things that matter.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Sep 2026 23:21:03 GMT</lastBuildDate>
-    <atom:link href="https://pdavilab.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 23 Dec 2026 01:44:35 GMT</lastBuildDate>
+    <atom:link href="https://pdavilab.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Why Simplicity Wins</title>
-      <link>https://pdavilab.github.io/essays/why-simplicity-wins.html</link>
-      <guid isPermaLink="true">https://pdavilab.github.io/essays/why-simplicity-wins.html</guid>
+      <link>https://pdavilab.com/essays/why-simplicity-wins.html</link>
+      <guid isPermaLink="true">https://pdavilab.com/essays/why-simplicity-wins.html</guid>
       <description>Complexity is the enemy of execution. In software, design, and life, the simple solution is often the best solution.</description>
       <pubDate>Wed, 24 Sep 2025 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Notes on Building</title>
-      <link>https://pdavilab.github.io/essays/notes-on-building.html</link>
-      <guid isPermaLink="true">https://pdavilab.github.io/essays/notes-on-building.html</guid>
-      <description>What I&apos;ve learned about building products, teams, and sustainable systems over the years.</description>
+      <link>https://pdavilab.com/essays/notes-on-building.html</link>
+      <guid isPermaLink="true">https://pdavilab.com/essays/notes-on-building.html</guid>
+      <description>What I&#39;ve learned about building products, teams, and sustainable systems over the years.</description>
       <pubDate>Fri, 15 Aug 2025 00:00:00 GMT</pubDate>
     </item>
   </channel>

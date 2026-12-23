@@ -2,7 +2,7 @@
 
 ## Objective
 Create a minimalist, text-first personal website (similar to [Paul Graham’s site](https://www.paulgraham.com/)) with slightly more modern aesthetics:
-- Blue tones for color scheme.
+- White page, one orange taken from the duck.
 - Simple navigation.
 - Easy to maintain (primarily text-based content).
 - No heavy frameworks; plain HTML + CSS (or Markdown -> static site generator).
@@ -28,20 +28,15 @@ Create a minimalist, text-first personal website (similar to [Paul Graham’s si
 - Deploy on **GitHub Pages** or **Netlify** (free + simple).
 
 ### 3. Design
-- **Typography**: Serif font for body text, sans-serif for headers.
-- **Colors**: 
-  - Background: white (#ffffff).
-  - Links + highlights: blue tones (#1e3a8a, #3b82f6).
-  - Text: dark gray/black (#111111).
-- **Layout**: 
-  - Max width ~650px for readability.
-  - Centered column of text.
-- **Navigation Bar**:
-  - Minimal, text-only.
-  - Blue hover effects.
+Decided 2026-12-22: between calnewport.com (says who you are first, white with one strong colour, two columns) and paulgraham.com (menu on the left, a "New:" strip, plain underlined lists).
+- **Duck**: small, only on the homepage, standing on the "New:" strip. `assets/duck.webp`; its head is the tab icon.
+- **Typography**: Alegreya Sans everywhere, Alegreya for long reading. Self-hosted in `assets/fonts/`.
+- **Colors**: variables at the top of `styles.css`, taken from the duck. White is the default for everyone, whatever their system setting; dark is a switch at the bottom of each page (`theme.js`).
+- **Layout**: menu on the left, text in a column of about 38rem. On phones the menu goes on top.
+- **One frame**: `layout()` in `build.js` holds the header, menu and footer for every page. Never edit the built `.html` files: the build overwrites them.
 
 ### 4. Content Workflow
-- Write essays/posts in Markdown (`/content/essays/essay-title.md`).
+- Essays are `src/*.md`, book notes `src/books/*.md`, and the words on Home, About and Contact `src/pages/*.md`.
 - Metadata (title, date) at top of file.
 - Build site with SSG → generates static HTML.
 - Commit + push → auto-deploy.
@@ -70,5 +65,5 @@ Create a minimalist, text-first personal website (similar to [Paul Graham’s si
 ## Definition of Done
 - Static site is live at personal domain (e.g., `yourname.com`).
 - Homepage, Essays, About, Contact fully working.
-- Minimalist design with blue tones, readable text.
+- Minimalist design, readable text.
 - Adding new essays requires only creating a Markdown file.

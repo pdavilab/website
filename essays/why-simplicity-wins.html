@@ -5,26 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Why Simplicity Wins - Patricio Davila</title>
   <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="alternate" type="application/rss+xml" title="Patricio Davila - Essays" href="../rss.xml">
+  <script src="../theme.js"></script>
 </head>
 <body>
-  <!-- Navigation -->
-  <nav>
+<div class="page">
+  <a class="name" href="../index.html">Patricio Davila</a>
+  <nav aria-label="Main">
     <a href="../index.html">Home</a>
-    <a href="../essays.html">Essays</a>
+    <a href="../essays.html" aria-current="page">Essays</a>
     <a href="../books.html">Books</a>
     <a href="../about.html">About</a>
     <a href="../contact.html">Contact</a>
+    <a href="../rss.xml">RSS</a>
   </nav>
 
-  <!-- Article -->
-  <h1>Why Simplicity Wins</h1>
-  
-  <div class="article-meta">
-    Published September 24, 2025
-  </div>
-
-  <div class="article-content">
-    <p>Complexity is the enemy of execution. In software, design, and life, the simple solution is often the best solution. Yet we consistently choose complexity over simplicity. Why?</p>
+  <main>
+    <article>
+      <h1>Why Simplicity Wins</h1>
+      <p class="date">September 24, 2025</p>
+      <div class="prose">
+<p>Complexity is the enemy of execution. In software, design, and life, the simple solution is often the best solution. Yet we consistently choose complexity over simplicity. Why?</p>
 <p>I&#39;ve spent years building software, and I&#39;ve seen this pattern repeat endlessly: teams start with simple solutions, then gradually add layers of complexity until the original problem is barely visible beneath the weight of abstractions, frameworks, and &quot;best practices.&quot;</p>
 <h2>The Complexity Trap</h2>
 <p>Complexity feels smart. It demonstrates our technical prowess and shows we&#39;ve considered edge cases. We add configuration files, abstraction layers, and sophisticated architectures because they feel professional.</p>
@@ -64,16 +66,15 @@
 <p>In a world that consistently pushes toward complexity, choosing simplicity is a competitive advantage. It&#39;s also a kindness—to future maintainers, to users, and to yourself.</p>
 <p>The next time you&#39;re tempted to add another layer, framework, or feature, ask yourself: what would the simplest solution look like? You might be surprised by how often it&#39;s also the best solution.</p>
 
-  </div>
+      </div>
+    </article>
+    <p class="back"><a href="../essays.html">Back to Essays</a></p>
+  </main>
 
-  <!-- Back navigation -->
-  <div class="back-nav">
-    <a href="../essays.html">← Back to Essays</a>
-  </div>
-
-  <!-- Footer -->
   <footer>
-    <p>© 2026 Patricio Davila · chanel.uptight970@passinbox.com · <a href="https://tukanmx.com" target="_blank">Tukan</a> · <a href="/rss.xml">RSS</a></p>
+    <span>© 2026 Patricio Davila</span>
+    <button id="theme" type="button" hidden>Dark background</button>
   </footer>
+</div>
 </body>
 </html>
